@@ -49,6 +49,7 @@ No empty commits. If there's a commit here, there's real code or a real note beh
 | 29 | 2026-11-28 | Longest Common Prefix (Python) |
 | 30 | 2026-11-29 | Coin Change (Python) |
 | 31 | 2026-11-30 | Linked List Cycle (Python) |
+| 32 | 2026-12-01 | Kth Largest Element in an Array (Python) |
 
 ## Why keep a daily log?
 
