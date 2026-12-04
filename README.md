@@ -51,6 +51,7 @@ No empty commits. If there's a commit here, there's real code or a real note beh
 | 31 | 2026-11-30 | Linked List Cycle (Python) |
 | 32 | 2026-12-01 | Kth Largest Element in an Array (Python) |
 | 33 | 2026-12-02 | Daily Temperatures (Python) |
+| 34 | 2026-12-03 | Number of Islands (Python) |
 
 ## Why keep a daily log?
 
