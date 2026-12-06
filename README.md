@@ -53,6 +53,7 @@ No empty commits. If there's a commit here, there's real code or a real note beh
 | 33 | 2026-12-02 | Daily Temperatures (Python) |
 | 34 | 2026-12-03 | Number of Islands (Python) |
 | 35 | 2026-12-04 | Rotate Array (Python) |
+| 36 | 2026-12-05 | Min Stack (Python) |
 
 ## Why keep a daily log?
 
