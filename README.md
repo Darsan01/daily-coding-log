@@ -54,6 +54,7 @@ No empty commits. If there's a commit here, there's real code or a real note beh
 | 34 | 2026-12-03 | Number of Islands (Python) |
 | 35 | 2026-12-04 | Rotate Array (Python) |
 | 36 | 2026-12-05 | Min Stack (Python) |
+| 37 | 2026-12-06 | Word Break (Python) |
 
 ## Why keep a daily log?
 
