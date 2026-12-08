@@ -56,6 +56,7 @@ No empty commits. If there's a commit here, there's real code or a real note beh
 | 36 | 2026-12-05 | Min Stack (Python) |
 | 37 | 2026-12-06 | Word Break (Python) |
 | 38 | 2026-12-07 | LRU Cache (Python) |
+| 39 | 2026-12-08 | Search in Rotated Sorted Array (Python) |
 
 ## Why keep a daily log?
 
