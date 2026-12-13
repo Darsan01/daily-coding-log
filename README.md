@@ -61,6 +61,7 @@ No empty commits. If there's a commit here, there's real code or a real note beh
 | 41 | 2026-12-10 | Trapping Rain Water (Python) |
 | 42 | 2026-12-11 | Binary Tree Level Order Traversal (Python) |
 | 43 | 2026-12-12 | Binary Tree Inorder Traversal (Python) |
+| 44 | 2026-12-13 | House Robber (Python) |
 
 ## Why keep a daily log?
 
