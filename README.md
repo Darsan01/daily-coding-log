@@ -64,6 +64,7 @@ No empty commits. If there's a commit here, there's real code or a real note beh
 | 44 | 2026-12-13 | House Robber (Python) |
 | 45 | 2026-12-14 | Merge K Sorted Lists (Python) |
 | 46 | 2026-12-15 | Course Schedule (Python) |
+| 47 | 2026-12-16 | Jump Game (Python) |
 
 ## Why keep a daily log?
 
