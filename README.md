@@ -66,6 +66,7 @@ No empty commits. If there's a commit here, there's real code or a real note beh
 | 46 | 2026-12-15 | Course Schedule (Python) |
 | 47 | 2026-12-16 | Jump Game (Python) |
 | 48 | 2026-12-17 | Add Two Numbers (Python) |
+| 49 | 2026-12-18 | Remove Duplicates from Sorted Array (Python) |
 
 ## Why keep a daily log?
 
