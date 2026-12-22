@@ -70,6 +70,7 @@ No empty commits. If there's a commit here, there's real code or a real note beh
 | 50 | 2026-12-19 | Single Number (Python) |
 | 51 | 2026-12-20 | Roman to Integer (Python) |
 | 52 | 2026-12-21 | Longest Consecutive Sequence (Python) |
+| 53 | 2026-12-22 | Missing Number (Python) |
 
 ## Why keep a daily log?
 
