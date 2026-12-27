@@ -75,6 +75,7 @@ No empty commits. If there's a commit here, there's real code or a real note beh
 | 55 | 2026-12-24 | Majority Element (Python) |
 | 56 | 2026-12-25 | Pascal's Triangle (Python) |
 | 57 | 2026-12-26 | Subsets (Python) |
+| 58 | 2026-12-27 | Validate Binary Search Tree (Python) |
 
 ## Why keep a daily log?
 
