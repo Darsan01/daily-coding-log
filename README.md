@@ -77,6 +77,7 @@ No empty commits. If there's a commit here, there's real code or a real note beh
 | 57 | 2026-12-26 | Subsets (Python) |
 | 58 | 2026-12-27 | Validate Binary Search Tree (Python) |
 | 59 | 2026-12-28 | Implement Queue using Stacks (Python) |
+| 60 | 2026-12-29 | Rotting Oranges (Python) |
 
 ## Why keep a daily log?
 
