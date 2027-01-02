@@ -81,6 +81,7 @@ No empty commits. If there's a commit here, there's real code or a real note beh
 | 61 | 2026-12-30 | Longest Increasing Subsequence (Python) |
 | 62 | 2026-12-31 | K Closest Points to Origin (Python) |
 | 63 | 2027-01-01 | Lowest Common Ancestor of a Binary Tree (Python) |
+| 64 | 2027-01-02 | Decode Ways (Python) |
 
 ## Why keep a daily log?
 
